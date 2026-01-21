@@ -1,0 +1,55 @@
+# ===============================
+# Node / NPM
+# ===============================
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# ===============================
+# Environment files
+# ===============================
+.env
+.env.*
+
+# ===============================
+# Mac / OS junk
+# ===============================
+.DS_Store
+
+# ===============================
+# Angular / Ionic
+# ===============================
+.angular/
+www/
+dist/
+coverage/
+# Backend
+mobile-backend/node_modules/
+mobile-backend/dist/
+
+# Frontend
+mobile-frontend/node_modules/
+mobile-frontend/dist/
+mobile-frontend/.angular/
+mobile-frontend/.vscode/
+
+
+
+# ===============================
+# Logs
+# ===============================
+logs/
+*.log
+
+# ===============================
+# IDE
+# ===============================
+.vscode/
+.idea/
+
+# ===============================
+# Optional: Capacitor / iOS / Android
+# ===============================
+ios/App/Pods/
+android/.gradle/
+android/app/build/

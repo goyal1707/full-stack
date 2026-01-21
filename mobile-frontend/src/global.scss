@@ -1,0 +1,115 @@
+/*
+ * App Global CSS
+ * ----------------------------------------------------------------------------
+ * Put style rules here that you want to apply globally. These styles are for
+ * the entire app and not just one component. Additionally, this file can be
+ * used as an entry point to import other CSS/Sass files to be included in the
+ * output CSS.
+ * For more information on global stylesheets, visit the documentation:
+ * https://ionicframework.com/docs/layout/global-stylesheets
+ */
+
+/* Core CSS required for Ionic components to work properly */
+@import "@ionic/angular/css/core.css";
+
+/* Basic CSS for apps built with Ionic */
+@import "@ionic/angular/css/normalize.css";
+@import "@ionic/angular/css/structure.css";
+@import "@ionic/angular/css/typography.css";
+@import "@ionic/angular/css/display.css";
+
+/* Optional CSS utils that can be commented out */
+@import "@ionic/angular/css/padding.css";
+@import "@ionic/angular/css/float-elements.css";
+@import "@ionic/angular/css/text-alignment.css";
+@import "@ionic/angular/css/text-transformation.css";
+@import "@ionic/angular/css/flex-utils.css";
+
+/**
+ * Ionic Dark Mode
+ * -----------------------------------------------------
+ * For more info, please see:
+ * https://ionicframework.com/docs/theming/dark-mode
+ */
+
+/* @import "@ionic/angular/css/palettes/dark.always.css"; */
+/* @import "@ionic/angular/css/palettes/dark.class.css"; */
+@import "@ionic/angular/css/palettes/dark.system.css";
+
+.page-wrapper {
+  --background: #f2f4f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.center-card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 360px;
+  padding: 30px 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.page-title {
+  text-align: center;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.page-subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+/* Inputs */
+ion-item,
+ion-input,
+ion-textarea {
+  --background: transparent;
+  --color: #111;
+  --placeholder-color: #666;
+  --placeholder-opacity: 1;
+  font-weight: 400;
+}
+
+ion-item {
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  margin-bottom: 14px;
+  padding-left: 8px;
+}
+
+/* Primary button */
+.primary-btn {
+  margin-top: 16px;
+  --background: #0066ff;
+  --border-radius: 8px;
+  height: 44px;
+  font-size: 15px;
+}
+
+/* Links */
+.action-links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+}
+
+.link {
+  font-size: 13px;
+  color: #0066ff;
+  cursor: pointer;
+}
+
+/* Back button */
+.back-btn {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 10;
+  --color: #3880ff;
+}

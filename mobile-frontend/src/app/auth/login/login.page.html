@@ -1,0 +1,49 @@
+<ion-content class="login-page">
+
+  <div class="login-card">
+
+    <h2>Login</h2>
+    <p class="subtitle">Welcome, please continue</p>
+
+    <form [formGroup]="loginForm" (ngSubmit)="submit()">
+       <ion-item lines="none">
+        <ion-input
+          type="email"
+          placeholder="Enter your Email"
+          formControlName="email">
+        </ion-input>
+       </ion-item>
+        <ion-item lines="none">
+        <ion-input
+          [type]="showPassword ? 'text' : 'password'"
+          placeholder="Enter your Password"
+          formControlName="password">
+        </ion-input>
+        <ion-icon
+          slot="end"
+          class="password-eye"
+          [name]="showPassword ? 'eye-off-outline' : 'eye-outline'"
+          (click)="togglePassword()">
+        </ion-icon>
+      </ion-item>
+    
+      <p class="error" *ngIf="isSubmitted && password?.errors">
+        Password must be at least 8 characters
+      </p>
+
+      <ion-button
+        expand="block"
+        class="continue-btn"
+        type="submit">
+        Continue
+      </ion-button>
+
+    </form>
+
+    <div class="actions">
+      <span class="link" (click)="goToForgot()">Forgot Password?</span>
+      <span class="link" (click)="goToSignup()">Sign up</span>
+    </div>
+
+  </div>
+</ion-content>

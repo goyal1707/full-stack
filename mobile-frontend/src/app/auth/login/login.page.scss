@@ -1,0 +1,87 @@
+.login-page {
+  --background: #f2f4f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  background: #ffffff;
+  width: 320px;
+  padding: 30px 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+.input-group {
+  margin-bottom: 14px;
+
+  ion-input {
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 10px;
+    --padding-start: 12px;
+    font-size: 14px;
+  }
+}
+
+.error {
+  font-size: 12px;
+  color: #dc2626;
+  margin: -6px 0 10px 4px;
+}
+
+.continue-btn {
+  margin-top: 10px;
+  --background: #0066ff;
+  --background-hover: #0052cc;
+  --border-radius: 8px;
+  font-size: 15px;
+  height: 44px;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+}
+
+.link {
+  font-size: 13px;
+  color: #0066ff;
+  cursor: pointer;
+}
+
+ion-input,
+ion-textarea {
+  --color: #111;        
+  --placeholder-color: #666;
+  --placeholder-opacity: 1;
+  font-weight: 400;
+}
+
+ion-input input,
+ion-textarea textarea {
+  color: #111 !important;
+  font-weight: 400;
+}
+
+.password-eye {
+  color: #000000;
+  font-size: 22px;
+  cursor: pointer;
+}
+
